@@ -1,0 +1,4 @@
+h1 {color: blue; text-align: center; font-weight: bold;}
+caption {color: darkgoldenrod; font-size: 25px;}
+th {width: 100px; color: limegreen; text-align: center; font-weight: bold;}
+th,td{border-collapse: collapse; border-color: black;}
