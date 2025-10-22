@@ -1,4 +1,13 @@
 h1 {color: blue; text-align: center; font-weight: bold;}
+table {margin: auto;}
 caption {color: darkgoldenrod; font-size: 25px;}
 th {width: 100px; color: limegreen; text-align: center; font-weight: bold;}
-th,td{border-collapse: collapse; border-color: black;}
+tr,th,td{border-collapse: collapse; border: black 1px solid;}
+.color-LMGSI{background-color: aqua;}
+.color-BD{background-color: blue;}
+.color-P{background-color: blueviolet;}
+.color-SI{background-color: brown;}
+.color-TUT{background-color: deeppink;}
+.color-AN{background-color: chocolate;}
+.color-DIW{background-color: coral;}
+.color-IPOI{background-color: darkgoldenrod;}
